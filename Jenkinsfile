@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout Code') {
             steps {
-                git branch: 'main', credentialsId: 'github-auth', url: 'https://github.com/iampradeep99/krph_dashbaord.git'
+                git branch: 'master', credentialsId: 'github-auth', url: 'https://github.com/iampradeep99/krph_dashbaord.git'
             }
         }
 
